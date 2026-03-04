@@ -1,0 +1,20 @@
+# ── Orquestração ──
+langgraph==1.0.10
+langchain==1.2.10
+langchain-core==1.2.17
+langchain-community==0.4.1
+langchain-text-splitters==1.1.1
+
+# ── LLM Providers ──
+langchain-groq==1.1.2
+langchain-ollama==1.0.1
+
+# ── Banco Vetorial ──
+qdrant-client==1.17.0
+
+# ── Processamento e Utilitários ──
+python-dotenv==1.2.2
+beautifulsoup4==4.14.3
+tqdm==4.67.3
+httpx==0.28.1
+pandas==3.0.1

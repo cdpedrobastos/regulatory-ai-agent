@@ -1,0 +1,42 @@
+# ── Credenciais e Configuração Local ──────────
+.env
+
+# ── Notas de Desenvolvimento (Agente) ────────
+GEMINI.md
+
+# ── Dados (Ignorar arquivos, manter estrutura) ─
+data/raw/lgpd/*
+!data/raw/lgpd/.gitkeep
+data/raw/ai_act/*
+!data/raw/ai_act/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# ── Artefatos de Execução e Cache ────────────
+qdrant_storage/
+ollama_storage/
+collected_responses.json
+evaluation_results.json
+ragas_report.csv
+collected_responses.json
+
+# ── Python (Compilados e Builds) ─────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# ── Ambientes Virtuais ───────────────────────
+.venv/
+env/
+venv/
+
+# ── IDEs e Editores ──────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
